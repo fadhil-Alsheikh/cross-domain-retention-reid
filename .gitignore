@@ -1,0 +1,6 @@
+*.pt
+*.pth
+*.zip
+__pycache__/
+*.pyc
+checkpoints/
