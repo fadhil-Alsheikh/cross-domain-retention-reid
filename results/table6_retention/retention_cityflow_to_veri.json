@@ -1,0 +1,43 @@
+{
+  "source": "cityflow",
+  "target": "veri",
+  "baseline_in": 57.6283300728982,
+  "baseline_cross": 29.280733022395193,
+  "components": {
+    "Triplet": {
+      "delta_in": 8.23,
+      "delta_cross": 2.62,
+      "R": 31.8,
+      "mAP_in": 65.85,
+      "mAP_cross": 31.9
+    },
+    "Circle": {
+      "delta_in": 17.62,
+      "delta_cross": -0.2,
+      "R": -1.2,
+      "mAP_in": 75.25,
+      "mAP_cross": 29.08
+    },
+    "CDCL": {
+      "delta_in": 3.22,
+      "delta_cross": 0.52,
+      "R": 16.1,
+      "mAP_in": 60.85,
+      "mAP_cross": 29.8
+    },
+    "SIE": {
+      "delta_in": 1.63,
+      "delta_cross": -0.35,
+      "R": -21.6,
+      "mAP_in": 59.26,
+      "mAP_cross": 28.93
+    },
+    "AQE+RR": {
+      "delta_in": 11.94,
+      "delta_cross": 6.07,
+      "R": 50.8,
+      "mAP_in": 69.57,
+      "mAP_cross": 35.35
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "dataset": "veri",
+  "results": [
+    {
+      "config": "ID only (CosFace)",
+      "mAP": 67.91,
+      "r1": 94.52,
+      "delta": "—"
+    },
+    {
+      "config": "+ Triplet",
+      "mAP": 69.7,
+      "r1": 94.7,
+      "delta": 1.78
+    },
+    {
+      "config": "+ Circle",
+      "mAP": 76.76,
+      "r1": 95.65,
+      "delta": 7.07
+    },
+    {
+      "config": "+ CDCL",
+      "mAP": 76.75,
+      "r1": 95.59,
+      "delta": -0.02
+    },
+    {
+      "config": "+ SIE (ours)",
+      "mAP": 76.84,
+      "r1": 95.83,
+      "delta": 0.09
+    },
+    {
+      "config": "+ AQE + RR",
+      "mAP": 83.26,
+      "r1": 95.53,
+      "delta": 6.42
+    }
+  ]
+}

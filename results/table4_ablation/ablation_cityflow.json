@@ -1,0 +1,41 @@
+{
+  "dataset": "cityflow",
+  "results": [
+    {
+      "config": "ID only (CosFace)",
+      "mAP": 58.69,
+      "r1": 78.92,
+      "delta": "—"
+    },
+    {
+      "config": "+ Triplet",
+      "mAP": 65.04,
+      "r1": 82.35,
+      "delta": 6.35
+    },
+    {
+      "config": "+ Circle",
+      "mAP": 76.46,
+      "r1": 86.44,
+      "delta": 11.42
+    },
+    {
+      "config": "+ CDCL",
+      "mAP": 75.45,
+      "r1": 86.93,
+      "delta": -1.01
+    },
+    {
+      "config": "+ SIE (ours)",
+      "mAP": 76.43,
+      "r1": 85.46,
+      "delta": 0.98
+    },
+    {
+      "config": "+ AQE + RR",
+      "mAP": 86.09,
+      "r1": 91.34,
+      "delta": 9.66
+    }
+  ]
+}

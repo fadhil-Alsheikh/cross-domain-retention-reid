@@ -1,0 +1,35 @@
+{
+  "dataset": "market",
+  "results": [
+    {
+      "config": "ID only (CosFace)",
+      "mAP": 74.85,
+      "r1": 82.57,
+      "delta": "—"
+    },
+    {
+      "config": "+ Triplet",
+      "mAP": 76.97,
+      "r1": 84.12,
+      "delta": 2.12
+    },
+    {
+      "config": "+ Circle",
+      "mAP": 76.96,
+      "r1": 83.02,
+      "delta": -0.01
+    },
+    {
+      "config": "+ SIE (ours)",
+      "mAP": 76.97,
+      "r1": 82.24,
+      "delta": 0.01
+    },
+    {
+      "config": "+ AQE + RR",
+      "mAP": 79.67,
+      "r1": 78.0,
+      "delta": 2.7
+    }
+  ]
+}

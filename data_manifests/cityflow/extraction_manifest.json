@@ -1,0 +1,33 @@
+{
+  "dataset": "CityFlowV2",
+  "version": "v2_identity_split",
+  "extracted_at": "2026-07-28T11:09:04",
+  "raw_root": "D:\\1paper\\AICity22_Track1_MTMC_Tracking",
+  "settings": {
+    "scenes_used": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05"
+    ],
+    "excluded": [
+      "S06 (no gt.txt)"
+    ],
+    "split": "identity-disjoint",
+    "train_ratio": 0.8,
+    "frame_stride": 10,
+    "min_size_px": 32,
+    "max_per_id_cam": 20,
+    "seed": 42
+  },
+  "stats": {
+    "n_train_imgs": 17393,
+    "n_train_ids": 533,
+    "n_test_ids": 133,
+    "n_query": 613,
+    "n_gallery": 4264,
+    "n_single_cam_ids": 3
+  },
+  "note": "Identity-disjoint 80/20 split over S01-S05. Test identities unseen in training, consistent with VeRi/Market protocol. Single-camera identities used for training only (cannot be evaluated cross-camera)."
+}
