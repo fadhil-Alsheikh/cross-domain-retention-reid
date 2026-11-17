@@ -1,0 +1,51 @@
+{
+  "tag": "cda_noCam",
+  "seed": 42,
+  "lambda_cda": 1.0,
+  "gamma_cam": 0.0,
+  "gamma_ds": 0.1,
+  "gamma_norm": 0.05,
+  "sampling": "balanced",
+  "pretrained": true,
+  "epochs": 30,
+  "size": [
+    384,
+    192
+  ],
+  "veri_plain": {
+    "mAP": 78.14,
+    "r1": 96.07
+  },
+  "veri_rr": {
+    "mAP": 83.17,
+    "r1": 96.07
+  },
+  "cityflow_plain": {
+    "mAP": 78.9,
+    "r1": 89.38
+  },
+  "cityflow_rr": {
+    "mAP": 87.95,
+    "r1": 92.97
+  },
+  "veri_diagnostics": {
+    "norm_mean": 2.933595895767212,
+    "norm_std": 0.5706396102905273,
+    "id_norm_cv": 0.18689575791358948,
+    "intra_dist": 0.3409115970134735,
+    "inter_centroid_dist": 1.0604815483093262,
+    "separation_ratio": 3.1107230186462402,
+    "n_images": 13257,
+    "n_ids": 200
+  },
+  "cityflow_diagnostics": {
+    "norm_mean": 3.591007947921753,
+    "norm_std": 0.8484678268432617,
+    "id_norm_cv": 0.22760941088199615,
+    "intra_dist": 0.29271718859672546,
+    "inter_centroid_dist": 1.1773779392242432,
+    "separation_ratio": 4.022237300872803,
+    "n_images": 4877,
+    "n_ids": 133
+  }
+}
